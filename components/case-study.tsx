@@ -1,7 +1,7 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { ArrowRight, Check, MapPin } from "lucide-react"
+import { ArrowDown, ArrowRight, Check, MapPin } from "lucide-react"
 
 const problems = [
   "38 fragmented intake processes.",
@@ -45,6 +45,90 @@ const results = [
 
 const sequence = ["Governance", "Experience", "Enablement", "Support"]
 
+const stages = [
+  {
+    step: "01",
+    title: "38 intakes",
+    points: ["Separate forms", "Late security review", "9 months to ship"],
+    gold: false,
+  },
+  {
+    step: "02",
+    title: "One front door",
+    points: ["16,000 engineers", "~11,000 requests / PI", "50 → 12 fields"],
+    gold: true,
+  },
+  {
+    step: "03",
+    title: "Governance table",
+    points: ["Security upfront", "Data & compliance", "One enterprise review"],
+    gold: false,
+  },
+  {
+    step: "04",
+    title: "UFDx",
+    points: ["BRD agent", "AI test cases", "4.5 months"],
+    gold: true,
+  },
+]
+
+function StageArrow() {
+  return (
+    <div className="flex items-center justify-center text-primary/70 py-1 lg:py-0 lg:px-1" aria-hidden="true">
+      <ArrowDown className="w-5 h-5 lg:hidden" />
+      <svg className="hidden lg:block w-8 h-4" viewBox="0 0 32 16" fill="none">
+        <path d="M0 8h26" stroke="currentColor" strokeWidth="1.5" strokeDasharray="3 3" />
+        <path d="M24 3l6 5-6 5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </div>
+  )
+}
+
+function UfdDiagram() {
+  return (
+    <figure className="mb-12 md:mb-16" aria-labelledby="ufd-diagram-caption">
+      <p className="text-xs md:text-sm text-primary uppercase tracking-[0.2em] font-semibold mb-4">How it evolved</p>
+      <ol className="flex flex-col lg:flex-row lg:items-stretch">
+        {stages.map((st, i) => (
+          <li key={st.step} className="contents">
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-60px" }}
+              transition={{ duration: 0.45, delay: i * 0.1 }}
+              className={`flex-1 rounded-2xl p-5 md:p-6 bg-card border ${
+                st.gold
+                  ? "border-primary/60 shadow-[0_0_30px_rgba(179,163,105,0.15)]"
+                  : "border-border"
+              }`}
+            >
+              <p className={`text-xs font-semibold tracking-[0.2em] ${st.gold ? "text-primary" : "text-muted-foreground"}`}>
+                STAGE {st.step}
+              </p>
+              <h3 className={`mt-2 text-xl font-bold ${st.gold ? "text-primary" : "text-foreground"}`}>{st.title}</h3>
+              <ul className="mt-3 space-y-1.5">
+                {st.points.map((pt) => (
+                  <li key={pt} className="flex gap-2 text-sm text-foreground/80">
+                    <span
+                      className={`mt-1.5 w-1.5 h-1.5 rounded-full shrink-0 ${st.gold ? "bg-primary" : "bg-muted-foreground/60"}`}
+                      aria-hidden="true"
+                    />
+                    {pt}
+                  </li>
+                ))}
+              </ul>
+            </motion.div>
+            {i < stages.length - 1 && <StageArrow />}
+          </li>
+        ))}
+      </ol>
+      <figcaption id="ufd-diagram-caption" className="mt-5 text-center text-sm text-muted-foreground tracking-wide">
+        Governance first · Experience · Enablement · Support
+      </figcaption>
+    </figure>
+  )
+}
+
 const fadeIn = {
   initial: { opacity: 0, y: 24 },
   whileInView: { opacity: 1, y: 0 },
@@ -83,7 +167,7 @@ export function CaseStudy() {
           </p>
           <p className="mt-3 inline-flex items-center gap-1.5 text-sm text-muted-foreground">
             <MapPin className="w-4 h-4" aria-hidden="true" />
-            Principal Product Manager, Developer Platforms · AT&amp;T · Jun 2024–Present
+            Principal Product Manager (Developer Technology) · AT&amp;T · Jun 2024–Present
           </p>
         </motion.header>
 
@@ -119,6 +203,9 @@ export function CaseStudy() {
             </ul>
           </motion.div>
         </div>
+
+        {/* Diagram */}
+        <UfdDiagram />
 
         {/* Results */}
         <motion.div {...fadeIn} className="mb-12 md:mb-16">

@@ -1,6 +1,7 @@
 import { HeroSection } from "@/components/hero-section"
 import { CaseStudy } from "@/components/case-study"
 import { BuilderProof } from "@/components/builder-proof"
+import { ThinkingSection } from "@/components/thinking-section"
 import { RoadJourney } from "@/components/road-journey"
 import { AcademicCore } from "@/components/academic-core"
 import { ProjectPortfolio } from "@/components/project-portfolio"
@@ -16,6 +17,7 @@ export default function Home() {
         <HeroSection />
         <CaseStudy />
         <BuilderProof />
+        <ThinkingSection />
         <ProjectPortfolio />
         <RoadJourney />
         <AcademicCore />

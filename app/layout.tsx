@@ -7,45 +7,27 @@ import './globals.css'
 const inter = Inter({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
+const DESCRIPTION =
+  "Colin James is a Principal PM building AI platforms developers trust. Unified Front Door: 38 intake processes → 1, 16,000 engineers, 9 → 4.5 months."
+
 export const metadata: Metadata = {
-  metadataBase: new URL('https://colinrjames.com'),
+  metadataBase: new URL('https://www.colinrjames.com'),
   title: 'Colin James | Principal Product Manager, AI Platforms',
-  description: 'Principal PM leading Unified Front Door at AT&T: one intake and governance platform for engineering, product and architecture, now evolving into an agentic SDLC platform. Seattle-based.',
+  description: DESCRIPTION,
+  alternates: {
+    canonical: 'https://www.colinrjames.com/',
+  },
   openGraph: {
     title: 'Colin James | Principal Product Manager, AI Platforms',
-    description: 'Principal PM leading Unified Front Door at AT&T: one intake and governance platform for engineering, product and architecture, now evolving into an agentic SDLC platform. Seattle-based.',
-    images: [
-      {
-        url: '/images/og-headshot.jpg',
-        width: 512,
-        height: 512,
-        alt: 'Colin James, Principal Product Manager',
-      },
-    ],
+    description: DESCRIPTION,
+    url: 'https://www.colinrjames.com/',
+    siteName: 'Colin James',
     type: 'website',
   },
   twitter: {
-    card: 'summary',
+    card: 'summary_large_image',
     title: 'Colin James | Principal Product Manager, AI Platforms',
-    description: 'Principal PM building AI platforms developers trust.',
-    images: ['/images/og-headshot.jpg'],
-  },
-  icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+    description: DESCRIPTION,
   },
 }
 

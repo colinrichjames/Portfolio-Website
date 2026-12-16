@@ -7,6 +7,7 @@ const sections = [
   { id: "hero", label: "Top" },
   { id: "case-study", label: "Case study" },
   { id: "built", label: "Things I've built" },
+  { id: "thinking", label: "How I think" },
   { id: "projects", label: "Earlier work" },
   { id: "roadmap", label: "Roadmap" },
   { id: "core", label: "Skills" },
