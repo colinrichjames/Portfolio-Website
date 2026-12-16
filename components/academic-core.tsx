@@ -247,20 +247,20 @@ const stats: {
     },
   },
   {
-    number: "5+",
-    label: "Years of Professional Experience",
+    number: "6",
+    label: "Years of Product Management",
     icon: Briefcase,
     Background: ExperienceBackground,
     back: {
-      type: "product",
-      role: "Engineering Product Lead | AT&T Internet Air",
-      impact:
-        "Architected the mobile self-install journey enabling 500K+ customers to activate home internet in under 15 minutes.",
-      innovation:
-        "Designed a 5-step unboxing flow with QR-code scanning and real-time signal strength placement.",
-      scale: "Launched across 47 states, bridging residential users to seamless 5G connectivity.",
-      metric: "15-Minute Setup",
-      newsUrl: "https://about.att.com/pages/internet-air",
+      type: "courses",
+      items: [
+        "Principal PM, Developer Platforms",
+        "Unified Front Door → UFDx",
+        "Agentic intake & BRD agent",
+        "AI test-case generation",
+        "Internet Air onboarding",
+        "Network Digital Twin",
+      ],
     },
   },
   {

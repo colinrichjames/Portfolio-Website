@@ -9,25 +9,25 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://colinrjames.com'),
-  title: 'Colin Richard James | Engineering Leader',
-  description: 'Engineering Leader with a Business Core. MSCS @ Georgia Tech | Building High-Performing Teams & Scalable Systems.',
+  title: 'Colin James | Principal Product Manager, AI Platforms',
+  description: 'Principal PM leading Unified Front Door at AT&T: one intake and governance platform for engineering, product and architecture, now evolving into an agentic SDLC platform. Seattle-based.',
   openGraph: {
-    title: 'Colin Richard James | Engineering Leader',
-    description: 'Engineering Leader with a Business Core. MSCS @ Georgia Tech | Building High-Performing Teams & Scalable Systems.',
+    title: 'Colin James | Principal Product Manager, AI Platforms',
+    description: 'Principal PM leading Unified Front Door at AT&T: one intake and governance platform for engineering, product and architecture, now evolving into an agentic SDLC platform. Seattle-based.',
     images: [
       {
         url: '/images/og-headshot.jpg',
         width: 512,
         height: 512,
-        alt: 'Colin James - Engineering Leader',
+        alt: 'Colin James, Principal Product Manager',
       },
     ],
     type: 'website',
   },
   twitter: {
     card: 'summary',
-    title: 'Colin Richard James | Engineering Leader',
-    description: 'Engineering Leader with a Business Core. MSCS @ Georgia Tech.',
+    title: 'Colin James | Principal Product Manager, AI Platforms',
+    description: 'Principal PM building AI platforms developers trust.',
     images: ['/images/og-headshot.jpg'],
   },
   icons: {

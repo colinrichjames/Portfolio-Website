@@ -1,5 +1,6 @@
 import { HeroSection } from "@/components/hero-section"
-import { AboutSection } from "@/components/about-section"
+import { CaseStudy } from "@/components/case-study"
+import { BuilderProof } from "@/components/builder-proof"
 import { RoadJourney } from "@/components/road-journey"
 import { AcademicCore } from "@/components/academic-core"
 import { ProjectPortfolio } from "@/components/project-portfolio"
@@ -13,10 +14,11 @@ export default function Home() {
       <main className="min-h-screen bg-background" role="main">
         <SectionDots />
         <HeroSection />
-        <AboutSection />
+        <CaseStudy />
+        <BuilderProof />
+        <ProjectPortfolio />
         <RoadJourney />
         <AcademicCore />
-        <ProjectPortfolio />
         <ContactFooter />
       </main>
     </PageLoader>

@@ -17,7 +17,7 @@ This is a Next.js 16 portfolio website using the App Router, React 19, and Tailw
 
 ### Key Structure
 
-- **app/page.tsx**: Single-page layout composing five main sections (HeroSection, AboutSection, ProjectPortfolio, RoadJourney, ContactSection)
+- **app/page.tsx**: Single-page layout: HeroSection, CaseStudy (UFD → UFDx), BuilderProof (Swole, Hired), ProjectPortfolio (earlier builder work), RoadJourney, AcademicCore, ContactFooter. Copy must use only facts Colin has supplied; no invented metrics.
 - **components/**: Section components and supporting UI elements
 - **components/ui/**: shadcn/ui components (new-york style, configured via components.json)
 - **lib/utils.ts**: `cn()` utility for Tailwind class merging

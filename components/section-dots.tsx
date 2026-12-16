@@ -4,11 +4,12 @@ import { useEffect, useState } from "react"
 import { motion } from "framer-motion"
 
 const sections = [
-  { id: "hero", label: "Hero" },
-  { id: "about", label: "About" },
+  { id: "hero", label: "Top" },
+  { id: "case-study", label: "Case study" },
+  { id: "built", label: "Things I've built" },
+  { id: "projects", label: "Earlier work" },
   { id: "roadmap", label: "Roadmap" },
-  { id: "core", label: "Core" },
-  { id: "projects", label: "Projects" },
+  { id: "core", label: "Skills" },
   { id: "contact", label: "Contact" },
 ]
 
