@@ -34,7 +34,7 @@ const stops = [
     city: "Dallas",
     title: "Technology Development Program",
     institute: "AT&T",
-    date: "Jan 2021 – May 2024",
+    date: "Jan 2021 – Jun 2022",
     description:
       "Product rotations across network, consumer and business technology at AT&T, including Internet Air onboarding and the Network Digital Twin.",
     metrics: [
