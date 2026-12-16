@@ -8,50 +8,48 @@ import { CarIcon } from "@/components/car-icon"
 const stops = [
   {
     city: "Seattle",
-    title: "Engineering Product Lead",
+    title: "Principal Product Manager, Developer Platforms",
     institute: "AT&T",
-    date: "2024 - Present",
+    date: "Jun 2024 – Present",
     description:
-      "Product Owner and Strategic Lead for the Unified Front Door (UFD) ecosystem. I orchestrate cross-functional teams across Engineering, DevOps, and Data Science to manage the intake lifecycle for 16,000+ users. While leading without direct reports, I define the product vision, set the technical tone for our Software Delivery Lifecycle (SDLC), and bridge the gap between 6+ stakeholder groups and our core development teams.",
+      "I lead Unified Front Door: one intake and governance platform for engineering, product and architecture, now evolving into an agentic SDLC platform (UFDx).",
     metrics: [
-      { value: "16K+", label: "Users" },
-      { value: "6+", label: "Stakeholder Groups" },
+      { value: "38 → 1", label: "Intake processes" },
+      { value: "16,000", label: "Engineers served" },
     ],
   },
   {
     city: "Atlanta",
-    title: "Master of Science in CS: Engineering & Design Strategy",
+    title: "M.S. Computer Science, HCI + Machine Learning",
     institute: "Georgia Tech",
-    date: "2023 - 2025",
+    date: "Aug 2023 – Dec 2025",
     description:
-      "MSCS with a specialization in Human-Computer Interaction (HCI). Mastered the intersection of backend architecture and user-centered design through advanced coursework.",
+      "Concentration in Human-Computer Interaction and Machine Learning.",
     metrics: [
-      { value: "3.8", label: "GPA" },
-      { value: "HCI", label: "Specialization" },
+      { value: "HCI", label: "Concentration" },
+      { value: "ML", label: "Concentration" },
     ],
   },
   {
     city: "Dallas",
     title: "Technology Development Program",
     institute: "AT&T",
-    date: "2021 - 2023",
+    date: "Jan 2021 – Jun 2022",
     description:
-      "Selected for AT&T's elite Technology Development Program. Executed a 1.5-year residency focused on Technical Business Management (TBM). Managed high-stakes rotations in Software Engineering and UX Design, architecting a $18M Azure migration and self-install fiber journeys.",
+      "Product rotations across network, consumer and business technology at AT&T, including Internet Air onboarding and the Network Digital Twin.",
     metrics: [
-      { value: "$18M", label: "Cost Savings" },
-      { value: "2", label: "Rotations" },
+      { value: "3", label: "Rotations" },
     ],
   },
   {
     city: "Seattle",
-    title: "Business & Technical Foundation",
+    title: "B.A. Business Administration, Management Information Systems",
     institute: "UW Foster School of Business",
-    date: "2017 - 2020",
+    date: "Sep 2017 – Dec 2020",
     description:
-      "Earned a Bachelor's degree in Management Information Systems, focusing on the critical intersection of business strategy and technical architecture.",
+      "Concentration in Management Information Systems.",
     metrics: [
-      { value: "MIS", label: "Degree" },
-      { value: "3.5", label: "GPA" },
+      { value: "MIS", label: "Concentration" },
     ],
   },
 ]
@@ -119,7 +117,7 @@ export function RoadJourney() {
             The Roadmap
           </h2>
           <p className="text-muted-foreground">
-            A road trip through innovation and leadership
+            The road from MIS to AI platforms
           </p>
         </motion.header>
 

@@ -22,7 +22,7 @@ const projects: Project[] = [
     title: "MKRHome",
     subtitle: "AI-Powered DIY Learning",
     description:
-      'Developed a full-stack web application (React/Node.js) featuring an OpenAI-driven assistant named "Roger" to provide real-time DIY feedback based on adult learning theories.',
+      'Full-stack React/Node.js app with "Roger," an OpenAI assistant that gives real-time DIY feedback.',
     videoId: "uYPU2nKgteI",
     device: "iphone",
     githubUrl: "https://github.com/colinrichjames/MKRHOME-Project",
@@ -34,7 +34,7 @@ const projects: Project[] = [
     title: "Ramblin' City",
     subtitle: "Video Game Design",
     description:
-      "Led a cross-functional team of three to architect a real-time 2D simulation from the ground up. I engineered complex AI entity behaviors\u2014including hostile \u2018Yellow Jacket\u2019 swarms and \u2018Bulldog\u2019 pathfinding\u2014while implementing a robust game state ecosystem featuring resource management, health regeneration systems, and modular quest architecture.",
+      "Led a team of three building a real-time 2D game with AI swarm and pathfinding behaviors.",
     videoId: "OvySUf1DCRs",
     device: "macbook",
     githubUrl: "https://github.com/colinrichjames/RamblinCity",
@@ -46,7 +46,7 @@ const projects: Project[] = [
     title: "IoT Smart Glove",
     subtitle: "Ubiquitous Computing",
     description:
-      "Developed a wearable IoT prototype designed to redefine human-computer interaction by replacing traditional remote controls with a seamless, gesture-based input system. We engineered a Random Forest classifier to recognize dynamic hand gestures in real-time.",
+      "Wearable gesture controller that replaces remote controls, using a Random Forest classifier for real-time gestures.",
     videoId: "Ry99R262HbM",
     device: "iphone",
     githubUrl: "https://github.com/colinrichjames/IoTSmartGlove",
@@ -580,29 +580,6 @@ export function ProjectPortfolio() {
       aria-labelledby="portfolio-heading"
     >
       <div className="max-w-6xl mx-auto">
-        {/* View Resume */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="text-center mb-10"
-        >
-          <motion.a
-            href="/ColinJamesResume.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.97 }}
-            transition={{ type: "spring", stiffness: 400, damping: 15 }}
-            className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-primary text-primary text-sm font-medium tracking-wide hover:bg-primary/10 transition-colors cursor-pointer"
-            aria-label="View Resume (PDF)"
-          >
-            <FileText className="w-4 h-4" aria-hidden="true" />
-            View Resume
-          </motion.a>
-        </motion.div>
-
         {/* Section header */}
         <motion.header
           initial={{ opacity: 0, y: 30 }}
@@ -612,7 +589,7 @@ export function ProjectPortfolio() {
           className="text-center mb-12"
         >
           <p className="text-sm md:text-base text-primary uppercase tracking-[0.2em] font-medium mb-3">
-            Graduate Research
+            Georgia Tech MSCS
           </p>
           <motion.h2
             id="portfolio-heading"
@@ -622,11 +599,10 @@ export function ProjectPortfolio() {
             transition={{ duration: 0.9, ease: [0.25, 0.1, 0.25, 1] }}
             className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground tracking-tighter"
           >
-            Project Portfolio
+            Earlier builder work
           </motion.h2>
           <p className="mt-4 text-muted-foreground max-w-2xl mx-auto">
-            A showcase of my Georgia Tech MSCS projects bridging HCI research with practical
-            engineering solutions.
+            Graduate projects in HCI, applied ML and game AI.
           </p>
         </motion.header>
 
