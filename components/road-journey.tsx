@@ -5,17 +5,51 @@ import { motion, useScroll, useTransform } from "framer-motion"
 import { MapPin } from "lucide-react"
 import { CarIcon } from "@/components/car-icon"
 
-const stops = [
+type Stop = {
+  city: string
+  title: string
+  institute: string
+  date: string
+  description: string
+  metrics: { value: string; label: string }[]
+}
+
+/**
+ * Next role: leave null until Colin confirms employer, title and start date.
+ * Nothing renders while this is null. When set, also change the AT&T stop's
+ * date from "Jun 2024 – Present" to its confirmed end date, and update
+ * UFD_ROLE_END in components/case-study.tsx.
+ *
+ * Example shape:
+ * { city: "Seattle", title: "<Title>", institute: "<Employer>", date: "<Mon YYYY> – Present",
+ *   description: "<One line Colin approves>", metrics: [] }
+ */
+const NEXT_ROLE: Stop | null = null
+
+// Titles and dates match ColinJamesResume.pdf exactly.
+const pastStops: Stop[] = [
   {
     city: "Seattle",
-    title: "Principal Product Manager, Developer Platforms",
+    title: "Principal Product Manager (Developer Technology)",
     institute: "AT&T",
     date: "Jun 2024 – Present",
     description:
-      "I lead Unified Front Door: one intake and governance platform for engineering, product and architecture, now evolving into an agentic SDLC platform (UFDx).",
+      "Built and scaled Unified Front Door, now evolving into UFDx, an agentic SDLC platform. Launched the BRD Agent and AI Reviewer.",
     metrics: [
       { value: "38 → 1", label: "Intake processes" },
       { value: "16,000", label: "Engineers served" },
+    ],
+  },
+  {
+    city: "Dallas",
+    title: "Lead Product Manager (Business Technology)",
+    institute: "AT&T",
+    date: "Oct 2023 – May 2024",
+    description:
+      "Directed product strategy for AT&T Business Operation Deprecation, rationalizing a 684-application portfolio.",
+    metrics: [
+      { value: "684", label: "Applications" },
+      { value: "299", label: "Systems to retire" },
     ],
   },
   {
@@ -23,8 +57,7 @@ const stops = [
     title: "M.S. Computer Science, HCI + Machine Learning",
     institute: "Georgia Tech",
     date: "Aug 2023 – Dec 2025",
-    description:
-      "Concentration in Human-Computer Interaction and Machine Learning.",
+    description: "Concentration in Human-Computer Interaction and Machine Learning.",
     metrics: [
       { value: "HCI", label: "Concentration" },
       { value: "ML", label: "Concentration" },
@@ -32,13 +65,26 @@ const stops = [
   },
   {
     city: "Dallas",
-    title: "Technology Development Program",
+    title: "Senior User Experience Designer (Consumer Technology)",
     institute: "AT&T",
-    date: "Jan 2021 – Jun 2022",
+    date: "Aug 2021 – Oct 2023",
     description:
-      "Product rotations across network, consumer and business technology at AT&T, including Internet Air onboarding and the Network Digital Twin.",
+      "Led end-to-end UX strategy for AT&T Internet Air onboarding and activation across a three-stage, 30-day customer journey.",
     metrics: [
-      { value: "3", label: "Rotations" },
+      { value: "20+", label: "Systems mapped" },
+      { value: "2", label: "Prototypes tested" },
+    ],
+  },
+  {
+    city: "Dallas",
+    title: "Technical Product Manager (Network Technology)",
+    institute: "AT&T",
+    date: "Jan 2021 – Aug 2021",
+    description:
+      "Launched a 0-to-1 Network Digital Twin and moved an 80-engineer organization from Waterfall to Lean-Agile.",
+    metrics: [
+      { value: "99%", label: "Inventory accuracy" },
+      { value: "40%", label: "Fewer dispatch delays" },
     ],
   },
   {
@@ -46,13 +92,12 @@ const stops = [
     title: "B.A. Business Administration, Management Information Systems",
     institute: "UW Foster School of Business",
     date: "Sep 2017 – Dec 2020",
-    description:
-      "Concentration in Management Information Systems.",
-    metrics: [
-      { value: "MIS", label: "Concentration" },
-    ],
+    description: "Concentration in Management Information Systems.",
+    metrics: [{ value: "MIS", label: "Concentration" }],
   },
 ]
+
+const stops: Stop[] = NEXT_ROLE ? [NEXT_ROLE, ...pastStops] : pastStops
 
 export function RoadJourney() {
   const sectionRef = useRef<HTMLElement>(null)

@@ -40,9 +40,9 @@ export function ContactFooter() {
             Building AI platforms people trust.
           </motion.h2>
           <p className="mt-4 text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Principal Product Manager with 6 years of product management, an M.S. in Computer Science from
-            Georgia Tech and a UW Foster degree in Management Information Systems. Seattle-based. Open to
-            Senior/Staff PM roles in AI platforms, developer tools, and governance.
+            Product leader with 6 years in product management, an M.S. in Computer Science from Georgia
+            Tech, and a UW Foster MIS degree. Seattle-based, focused on enterprise AI platforms, developer
+            tools, and governance.
           </p>
         </motion.div>
 
