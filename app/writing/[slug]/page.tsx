@@ -73,7 +73,7 @@ export default async function EssayPage({ params }: { params: Promise<{ slug: st
         </div>
 
         <p className="mt-12 pt-6 border-t border-border text-sm text-muted-foreground">
-          Colin James · Principal Product Manager · Seattle
+          Colin James · Seattle
         </p>
 
         {other && (

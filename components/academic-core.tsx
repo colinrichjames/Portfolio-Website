@@ -7,16 +7,12 @@ const proofCards = [
   {
     title: "AI governance",
     icon: ShieldCheck,
-    points: [
-      "Preset go/no-go criteria",
-      "Risk-tiered fast track",
-      "Security, data and compliance at one table",
-    ],
+    points: ["Preset go/no-go criteria", "Risk-tiered fast track", "Legal, Cyber and Privacy at one table"],
   },
   {
-    title: "Developer platforms",
+    title: "Enterprise AI platforms",
     icon: Layers,
-    points: ["Unified Front Door for 16,000 engineers", "~11,000 requests per PI"],
+    points: ["Vendor feature roadmaps", "Pilot entry criteria", "Production rollout", "Adoption measurement"],
   },
   {
     title: "Agentic evaluation",
@@ -24,9 +20,13 @@ const proofCards = [
     points: ["BRD agent", "AI test cases: 85% usable without edits", "Human-in-the-loop validation"],
   },
   {
-    title: "Enterprise adoption",
+    title: "Developer platforms & adoption",
     icon: Users,
-    points: ["Governance first, then experience, enablement, support", "Intake cut from 50 to 12 fields"],
+    points: [
+      "16,000 engineers on Unified Front Door",
+      "Intake cut from 50 to 12 fields",
+      "Release guidance employees actually use",
+    ],
   },
 ]
 

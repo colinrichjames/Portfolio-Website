@@ -5,8 +5,29 @@ import { motion, useScroll, useTransform } from "framer-motion"
 import { MapPin } from "lucide-react"
 import { CarIcon } from "@/components/car-icon"
 
+type Stop = {
+  city: string
+  title: string
+  institute: string
+  date: string
+  description: string
+  metrics: { value: string; label: string }[]
+}
+
+/**
+ * Next role: leave null until Colin confirms employer, title and start date.
+ * Nothing renders while this is null. When set, also change the AT&T stop's
+ * date from "Jun 2024 – Present" to its confirmed end date, and update
+ * UFD_ROLE_END in components/case-study.tsx.
+ *
+ * Example shape:
+ * { city: "Seattle", title: "<Title>", institute: "<Employer>", date: "<Mon YYYY> – Present",
+ *   description: "<One line Colin approves>", metrics: [] }
+ */
+const NEXT_ROLE: Stop | null = null
+
 // Titles and dates match ColinJamesResume.pdf exactly.
-const stops = [
+const pastStops: Stop[] = [
   {
     city: "Seattle",
     title: "Principal Product Manager (Developer Technology)",
@@ -75,6 +96,8 @@ const stops = [
     metrics: [{ value: "MIS", label: "Concentration" }],
   },
 ]
+
+const stops: Stop[] = NEXT_ROLE ? [NEXT_ROLE, ...pastStops] : pastStops
 
 export function RoadJourney() {
   const sectionRef = useRef<HTMLElement>(null)

@@ -192,7 +192,7 @@ export function HeroSection() {
             transition={springBounce}
             className="text-[1.6rem] leading-[1.15] md:text-5xl md:leading-[1.1] font-bold text-foreground tracking-tight text-balance mb-3 md:mb-5"
           >
-            Principal PM building <span className="text-primary">AI platforms</span> developers trust.
+            Product leader building <span className="text-primary">enterprise AI platforms</span> people trust.
           </motion.h1>
 
           {/* Subhead */}
@@ -201,8 +201,18 @@ export function HeroSection() {
             transition={fadeUp}
             className="text-sm md:text-lg text-foreground/80 leading-snug md:leading-relaxed text-pretty max-w-2xl mx-auto mb-4 md:mb-8"
           >
-            I lead Unified Front Door at AT&amp;T — one intake and governance platform for engineering,
-            product and architecture, now evolving into an agentic SDLC platform.
+            I build the governance, adoption, and agentic workflows that get AI capabilities into employees&apos;
+            hands quickly and safely. Most recently, I led Unified Front Door at AT&amp;T — one intake and
+            governance platform for 16,000 engineers.
+          </motion.p>
+
+          {/* Metric caption — AT&T case-study proof */}
+          <motion.p
+            variants={liftItem}
+            transition={fadeUp}
+            className="text-[11px] md:text-xs uppercase tracking-[0.18em] text-muted-foreground mb-2"
+          >
+            Unified Front Door, AT&amp;T
           </motion.p>
 
           {/* Metric cards */}
@@ -264,7 +274,7 @@ export function HeroSection() {
             className="mt-4 md:mt-6 flex items-start md:items-center justify-center gap-1.5 text-xs md:text-sm text-muted-foreground text-pretty"
           >
             <MapPin className="w-3.5 h-3.5 mt-0.5 md:mt-0 shrink-0" aria-hidden="true" />
-            <span>Seattle-based. Open to Senior/Staff PM roles in AI platforms, developer tools, and governance.</span>
+            <span>Seattle-based · Enterprise AI platforms · Developer tools · AI governance</span>
           </motion.p>
         </motion.div>
       </div>

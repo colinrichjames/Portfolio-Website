@@ -1,8 +1,8 @@
-# Colin James | Principal Product Manager, AI Platforms
+# Colin James | Enterprise AI Platforms
 
 Source for [colinrjames.com](https://colinrjames.com).
 
-Principal PM building AI platforms developers trust. I lead Unified Front Door at AT&T: one intake and governance platform for engineering, product and architecture, now evolving into an agentic SDLC platform (UFDx).
+Product leader building enterprise AI platforms people trust. Flagship case study: Unified Front Door at AT&T, one intake and governance platform for 16,000 engineers, now evolving into an agentic SDLC platform (UFDx).
 
 ## Page structure
 

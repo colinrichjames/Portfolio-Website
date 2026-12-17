@@ -8,17 +8,17 @@ const inter = Inter({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 const DESCRIPTION =
-  "Colin James is a Principal PM building AI platforms developers trust. Unified Front Door: 38 intake processes → 1, 16,000 engineers, 9 → 4.5 months."
+  "Colin James builds enterprise AI platforms people trust — governance, adoption, and agentic workflows. Unified Front Door at AT&T: 38 intake processes → 1, 16,000 engineers, 9 → 4.5 months."
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.colinrjames.com'),
-  title: 'Colin James | Principal Product Manager, AI Platforms',
+  title: 'Colin James | Enterprise AI Platforms',
   description: DESCRIPTION,
   alternates: {
     canonical: 'https://www.colinrjames.com/',
   },
   openGraph: {
-    title: 'Colin James | Principal Product Manager, AI Platforms',
+    title: 'Colin James | Enterprise AI Platforms',
     description: DESCRIPTION,
     url: 'https://www.colinrjames.com/',
     siteName: 'Colin James',
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Colin James | Principal Product Manager, AI Platforms',
+    title: 'Colin James | Enterprise AI Platforms',
     description: DESCRIPTION,
   },
 }

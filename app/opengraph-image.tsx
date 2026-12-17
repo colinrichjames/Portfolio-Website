@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og"
 import { GOLD, loadOgFonts, loadPortraitDataUri } from "@/lib/og-assets"
 
-export const alt = "Colin James: Principal PM building AI platforms developers trust"
+export const alt = "Colin James: Product leader building enterprise AI platforms people trust"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 
@@ -42,11 +42,15 @@ export default async function OpengraphImage() {
             <div style={{ fontSize: 26, fontWeight: 500, color: GOLD, letterSpacing: 6, textTransform: "uppercase" }}>
               Colin James
             </div>
-            <div style={{ marginTop: 22, fontSize: 60, fontWeight: 700, lineHeight: 1.08, maxWidth: 720 }}>
-              Principal PM building AI platforms developers trust.
+            <div style={{ marginTop: 22, fontSize: 56, fontWeight: 700, lineHeight: 1.08, maxWidth: 740 }}>
+              Product leader building enterprise AI platforms people trust.
             </div>
           </div>
 
+          <div style={{ display: "flex", flexDirection: "column" }}>
+          <div style={{ fontSize: 18, fontWeight: 500, color: "#a8a29e", letterSpacing: 3, textTransform: "uppercase", marginBottom: 12 }}>
+            Unified Front Door, AT&T
+          </div>
           <div style={{ display: "flex", gap: 18 }}>
             {metrics.map((m) => (
               <div
@@ -75,6 +79,7 @@ export default async function OpengraphImage() {
                 <div style={{ marginTop: 6, fontSize: 20, fontWeight: 500, color: "#a8a29e" }}>{m.label}</div>
               </div>
             ))}
+          </div>
           </div>
         </div>
 

@@ -43,6 +43,9 @@ const results = [
   { value: "~$375", label: "estimated value per request" },
 ]
 
+/** Final year at AT&T. Update once Colin confirms his end date (e.g. "Dec 2026"). */
+const UFD_ROLE_END = "2026"
+
 const sequence = ["Governance", "Experience", "Enablement", "Support"]
 
 const stages = [
@@ -159,7 +162,8 @@ export function CaseStudy() {
             id="case-study-heading"
             className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground tracking-tighter"
           >
-            Unified Front Door <span className="text-primary">→ UFDx</span>
+            Unified Front Door <span className="text-primary">→ UFDx</span>{" "}
+            <span className="text-muted-foreground font-semibold">(AT&amp;T)</span>
           </h2>
           <p className="mt-4 text-lg text-foreground/80 max-w-3xl leading-relaxed">
             One intake and governance platform for engineering, product and architecture at AT&amp;T, now
@@ -167,7 +171,7 @@ export function CaseStudy() {
           </p>
           <p className="mt-3 inline-flex items-center gap-1.5 text-sm text-muted-foreground">
             <MapPin className="w-4 h-4" aria-hidden="true" />
-            Principal Product Manager (Developer Technology) · AT&amp;T · Jun 2024–Present
+            Principal Product Manager, Developer Technology · AT&amp;T · Jun 2024–{UFD_ROLE_END}
           </p>
         </motion.header>
 
@@ -251,6 +255,16 @@ export function CaseStudy() {
             </div>
           </div>
         </motion.div>
+
+        {/* Closing: why it transfers */}
+        <motion.p
+          {...fadeIn}
+          className="mt-10 md:mt-12 max-w-3xl text-lg md:text-xl text-foreground/85 leading-relaxed"
+        >
+          <span className="text-primary font-semibold">The playbook transfers:</span> vendor roadmap decisions,
+          pilot go/no-go gates, security/privacy/legal review, adoption and support — governance first, then
+          experience, enablement, support.
+        </motion.p>
       </div>
     </section>
   )
