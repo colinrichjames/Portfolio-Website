@@ -17,7 +17,9 @@ This is a Next.js 16 portfolio website using the App Router, React 19, and Tailw
 
 ### Key Structure
 
-- **app/page.tsx**: Single-page layout: HeroSection, CaseStudy (UFD → UFDx), BuilderProof (Swole, Hired), ProjectPortfolio (earlier builder work), RoadJourney, AcademicCore, ContactFooter. Copy must use only facts Colin has supplied; no invented metrics.
+- **app/page.tsx**: Single-page layout: HeroSection, CaseStudy (UFD → UFDx, with native 4-stage diagram), BuilderProof (Swole, Hired, Portfolio phone frames; add dark-mode screenshots via the `screenshot` field), ThinkingSection, ProjectPortfolio (earlier builder work), RoadJourney (titles/dates match the resume exactly), AcademicCore (skills proof cards), ContactFooter. Copy must use only facts Colin has supplied; no invented metrics.
+- **app/writing/[slug]**: "How I think" essays, content in lib/writing.ts (each under 300 words).
+- **app/opengraph-image.tsx, icon.tsx, apple-icon.tsx**: generated at build with next/og; fonts in assets/fonts.
 - **components/**: Section components and supporting UI elements
 - **components/ui/**: shadcn/ui components (new-york style, configured via components.json)
 - **lib/utils.ts**: `cn()` utility for Tailwind class merging

@@ -54,7 +54,6 @@ const fadeUp = {
 
 export function HeroSection() {
   const [shouldAnimate, setShouldAnimate] = useState(false)
-  const [checked, setChecked] = useState(false)
 
   // ── Cursor parallax motion values ──
   const mouseX = useMotionValue(0)
@@ -74,7 +73,6 @@ export function HeroSection() {
       setShouldAnimate(true)
       sessionStorage.setItem(SESSION_KEY, "1")
     }
-    setChecked(true)
   }, [])
 
   const handleMouseMove = (e: React.MouseEvent<HTMLElement>) => {
@@ -85,16 +83,6 @@ export function HeroSection() {
   const handleMouseLeave = () => {
     mouseX.set(0)
     mouseY.set(0)
-  }
-
-  if (!checked) {
-    return (
-      <section
-        id="hero"
-        className="min-h-[100svh] flex flex-col relative md:snap-start"
-        aria-labelledby="hero-heading"
-      />
-    )
   }
 
   const initial = shouldAnimate ? "hidden" : "show"
@@ -109,7 +97,7 @@ export function HeroSection() {
       onMouseLeave={handleMouseLeave}
     >
       {/* ── Background — Iris zoom-out entrance (short on mobile so metrics stay above the fold) ── */}
-      <div className="relative h-[12svh] md:h-[24vh] w-full overflow-hidden">
+      <div className="relative h-[30svh] md:h-[58vh] w-full overflow-hidden">
         <motion.div
           className="absolute inset-0"
           initial={shouldAnimate ? { scale: 1.15, opacity: 0 } : false}
@@ -125,19 +113,22 @@ export function HeroSection() {
               src="/images/colin-graduation.jpeg"
               alt=""
               fill
-              className="object-cover object-top"
+              className="object-cover object-[55%_18%] md:object-[55%_8%]"
+              sizes="100vw"
               priority
               aria-hidden="true"
             />
           </motion.div>
         </motion.div>
-        <div className="absolute inset-0 bg-gradient-to-b from-background/30 via-background/50 to-background" />
+        {/* Light overall dim for contrast; heavy fade only at the bottom seam so the face stays visible */}
+        <div className="absolute inset-0 bg-background/25" />
+        <div className="absolute inset-x-0 bottom-0 h-2/5 md:h-1/5 bg-gradient-to-b from-transparent to-background" />
       </div>
 
       {/* ── Content ── */}
       <div className="relative flex-1 flex flex-col items-center justify-start px-5 pb-8 md:pb-16">
         {/* Headshot */}
-        <motion.div className="-mt-10 md:-mt-16 mb-2 md:mb-4" style={{ x: headX, y: headY }}>
+        <motion.div className="-mt-10 md:-mt-14 mb-2 md:mb-4" style={{ x: headX, y: headY }}>
           <motion.div
             className="relative"
             initial={shouldAnimate ? { opacity: 0, scale: 0.85, y: 14 } : false}
@@ -162,7 +153,7 @@ export function HeroSection() {
               transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
             />
             <div
-              className="relative w-20 h-20 md:w-32 md:h-32 rounded-full border-4 border-background overflow-hidden"
+              className="relative w-20 h-20 md:w-28 md:h-28 rounded-full border-4 border-background overflow-hidden"
               style={{
                 boxShadow: "0 0 20px rgba(179, 163, 105, 0.4), 0 0 40px rgba(179, 163, 105, 0.2)",
               }}
@@ -201,7 +192,7 @@ export function HeroSection() {
             transition={springBounce}
             className="text-[1.6rem] leading-[1.15] md:text-5xl md:leading-[1.1] font-bold text-foreground tracking-tight text-balance mb-3 md:mb-5"
           >
-            Principal PM building <span className="text-primary">AI platforms</span> developers trust.
+            Product leader building <span className="text-primary">enterprise AI platforms</span> people trust.
           </motion.h1>
 
           {/* Subhead */}
@@ -210,8 +201,18 @@ export function HeroSection() {
             transition={fadeUp}
             className="text-sm md:text-lg text-foreground/80 leading-snug md:leading-relaxed text-pretty max-w-2xl mx-auto mb-4 md:mb-8"
           >
-            I lead Unified Front Door at AT&amp;T — one intake and governance platform for engineering,
-            product and architecture, now evolving into an agentic SDLC platform.
+            I build the governance, adoption, and agentic workflows that get AI capabilities into employees&apos;
+            hands quickly and safely. Most recently, I led Unified Front Door at AT&amp;T — one intake and
+            governance platform for 16,000 engineers.
+          </motion.p>
+
+          {/* Metric caption — AT&T case-study proof */}
+          <motion.p
+            variants={liftItem}
+            transition={fadeUp}
+            className="text-[11px] md:text-xs uppercase tracking-[0.18em] text-muted-foreground mb-2"
+          >
+            Unified Front Door, AT&amp;T
           </motion.p>
 
           {/* Metric cards */}
@@ -273,7 +274,7 @@ export function HeroSection() {
             className="mt-4 md:mt-6 flex items-start md:items-center justify-center gap-1.5 text-xs md:text-sm text-muted-foreground text-pretty"
           >
             <MapPin className="w-3.5 h-3.5 mt-0.5 md:mt-0 shrink-0" aria-hidden="true" />
-            <span>Seattle-based. Open to Senior/Staff PM roles in AI platforms, developer tools, and governance.</span>
+            <span>Seattle-based · Enterprise AI platforms · Developer tools · AI governance</span>
           </motion.p>
         </motion.div>
       </div>
